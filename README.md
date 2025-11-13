@@ -32,7 +32,7 @@ A robust NestJS-based inventory management system with PostgreSQL and TypeORM th
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/ellatech-inventory-api.git
+git clone https://github.com/samuel-mulu/ellatech.git
 cd ellatech-inventory-api
 ```
 
