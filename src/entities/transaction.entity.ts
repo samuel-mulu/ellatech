@@ -35,15 +35,11 @@ export class Transaction {
   @CreateDateColumn({ name: 'timestamp' })
   timestamp: Date;
 
-  @ManyToOne(() => Product, (product) => product.transactions, {
-    onDelete: 'CASCADE',
-  })
+  @ManyToOne(() => Product, (product) => product.transactions)
   @JoinColumn({ name: 'product_id' })
   product: Product;
 
-  @ManyToOne(() => User, (user) => user.transactions, {
-    onDelete: 'CASCADE',
-  })
+  @ManyToOne(() => User, (user) => user.transactions)
   @JoinColumn({ name: 'user_id' })
   user: User;
 }

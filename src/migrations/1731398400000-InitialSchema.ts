@@ -53,7 +53,7 @@ export class InitialSchema1731398400000 implements MigrationInterface {
       ADD CONSTRAINT "FK_transactions_product"
       FOREIGN KEY ("product_id")
       REFERENCES "products"("id")
-      ON DELETE CASCADE
+      ON DELETE RESTRICT
       ON UPDATE NO ACTION
     `);
 
@@ -62,7 +62,7 @@ export class InitialSchema1731398400000 implements MigrationInterface {
       ADD CONSTRAINT "FK_transactions_user"
       FOREIGN KEY ("user_id")
       REFERENCES "users"("id")
-      ON DELETE CASCADE
+      ON DELETE RESTRICT
       ON UPDATE NO ACTION
     `);
 

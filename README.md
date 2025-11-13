@@ -34,7 +34,7 @@ A robust NestJS-based inventory management system with PostgreSQL and TypeORM th
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/ellatech-inventory-api.git
+git clone https://github.com/samuel-mulu/ellatech.git
 cd ellatech-inventory-api
 ```
 
@@ -467,7 +467,7 @@ src/
 2. **No Authentication**: For simplicity, no JWT/authentication is implemented (but userId is tracked for transactions).
 3. **Simple User Model**: Users only have name and email (no password, roles, etc.).
 4. **No Pagination**: Transaction history returns all records (would need pagination in production).
-5. **No Soft Deletes**: Entities are permanently deleted (CASCADE delete is used).
+5. **No Soft Deletes**: Hard deletes with RESTRICT constraints (prevents deletion if transaction history exists).
 
 ### Trade-offs
 
