@@ -2,6 +2,8 @@
 
 A robust NestJS-based inventory management system with PostgreSQL and TypeORM that manages users, products, and transaction history with full transaction safety.
 
+> **Note**: This project was completed as a take-home exercise within the suggested 3-5 hour timeframe, demonstrating efficient problem-solving and prioritization of critical features like transaction safety and data validation.
+
 ## Tech Stack
 
 - **NestJS** - Progressive Node.js framework
